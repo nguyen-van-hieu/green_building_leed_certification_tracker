@@ -1,0 +1,28 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import ProjectOverview from "../components/ProjectOverview.astro";
+import CategoryTabs from "../components/CategoryTabs.astro";
+import PointsCalculator from "../components/PointsCalculator.astro";
+import CertificationLevel from "../components/CertificationLevel.astro";
+import ProgressDashboard from "../components/ProgressDashboard.astro";
+---
+
+<Layout title="LEED Certification Tracker">
+  <Header />
+  <main class="min-h-screen bg-gradient-to-br from-emerald-50 via-green-50 to-teal-50">
+    <ProjectOverview />
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2 space-y-8">
+          <CategoryTabs />
+          <PointsCalculator />
+        </div>
+        <div class="space-y-8">
+          <CertificationLevel />
+          <ProgressDashboard />
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>

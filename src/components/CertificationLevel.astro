@@ -1,0 +1,99 @@
+---
+---
+
+<section class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+  <div class="bg-gradient-to-r from-purple-500 to-pink-500 px-6 py-4">
+    <h2 class="text-xl font-bold text-white mb-1">Certification Level</h2>
+    <p class="text-purple-100 text-sm">Track your progress toward LEED certification</p>
+  </div>
+  
+  <div class="p-6">
+    <div class="text-center mb-6">
+      <div class="relative w-32 h-32 mx-auto mb-4">
+        <svg class="w-32 h-32 transform -rotate-90" viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="50" stroke="#e5e7eb" stroke-width="8" fill="none"/>
+          <circle 
+            cx="60" 
+            cy="60" 
+            r="50" 
+            stroke="#10b981" 
+            stroke-width="8" 
+            fill="none"
+            stroke-linecap="round"
+            stroke-dasharray="314"
+            stroke-dashoffset="314"
+            id="progress-circle"
+            class="transition-all duration-1000 ease-out"
+          />
+        </svg>
+        <div class="absolute inset-0 flex items-center justify-center">
+          <div class="text-center">
+            <div class="text-2xl font-bold text-gray-900" id="total-points">0</div>
+            <div class="text-xs text-gray-500">points</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="space-y-2">
+        <div class="text-lg font-semibold text-gray-900" id="current-level">Not Certified</div>
+        <div class="text-sm text-gray-600" id="points-to-next">40 points needed for Certified</div>
+      </div>
+    </div>
+    
+    <div class="space-y-3">
+      <div class="certification-level flex items-center justify-between p-3 rounded-lg border" id="certified-level">
+        <div class="flex items-center">
+          <div class="w-4 h-4 rounded-full bg-gray-300 mr-3"></div>
+          <div>
+            <div class="font-medium text-gray-900">Certified</div>
+            <div class="text-sm text-gray-500">40-49 points</div>
+          </div>
+        </div>
+        <div class="text-sm text-gray-400">40 pts needed</div>
+      </div>
+      
+      <div class="certification-level flex items-center justify-between p-3 rounded-lg border" id="silver-level">
+        <div class="flex items-center">
+          <div class="w-4 h-4 rounded-full bg-gray-400 mr-3"></div>
+          <div>
+            <div class="font-medium text-gray-900">Silver</div>
+            <div class="text-sm text-gray-500">50-59 points</div>
+          </div>
+        </div>
+        <div class="text-sm text-gray-400">50 pts needed</div>
+      </div>
+      
+      <div class="certification-level flex items-center justify-between p-3 rounded-lg border" id="gold-level">
+        <div class="flex items-center">
+          <div class="w-4 h-4 rounded-full bg-yellow-400 mr-3"></div>
+          <div>
+            <div class="font-medium text-gray-900">Gold</div>
+            <div class="text-sm text-gray-500">60-79 points</div>
+          </div>
+        </div>
+        <div class="text-sm text-gray-400">60 pts needed</div>
+      </div>
+      
+      <div class="certification-level flex items-center justify-between p-3 rounded-lg border" id="platinum-level">
+        <div class="flex items-center">
+          <div class="w-4 h-4 rounded-full bg-gray-800 mr-3"></div>
+          <div>
+            <div class="font-medium text-gray-900">Platinum</div>
+            <div class="text-sm text-gray-500">80+ points</div>
+          </div>
+        </div>
+        <div class="text-sm text-gray-400">80 pts needed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .certification-level.active {
+    @apply bg-emerald-50 border-emerald-200;
+  }
+  
+  .certification-level.active .w-4 {
+    @apply bg-emerald-500;
+  }
+</style>

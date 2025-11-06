@@ -1,0 +1,103 @@
+---
+---
+
+<section class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+  <div class="border-b border-gray-200 bg-gradient-to-r from-gray-50 to-white">
+    <div class="px-6 py-4">
+      <h2 class="text-2xl font-bold text-gray-900 mb-2">LEED Categories</h2>
+      <p class="text-gray-600">Select a category to view and manage credits</p>
+    </div>
+    
+    <div class="px-6">
+      <nav class="flex space-x-1 overflow-x-auto pb-4" id="category-tabs">
+        <button 
+          class="category-tab active whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200"
+          data-name="sustainable-sites-tab"
+          data-description="Switch to Sustainable Sites category"
+          data-category="sustainable-sites"
+        >
+          Sustainable Sites
+          <span class="ml-2 px-2 py-1 text-xs bg-emerald-100 text-emerald-700 rounded-full">26 pts</span>
+        </button>
+        
+        <button 
+          class="category-tab whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200"
+          data-name="water-efficiency-tab"
+          data-description="Switch to Water Efficiency category"
+          data-category="water-efficiency"
+        >
+          Water Efficiency
+          <span class="ml-2 px-2 py-1 text-xs bg-blue-100 text-blue-700 rounded-full">10 pts</span>
+        </button>
+        
+        <button 
+          class="category-tab whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200"
+          data-name="energy-atmosphere-tab"
+          data-description="Switch to Energy & Atmosphere category"
+          data-category="energy-atmosphere"
+        >
+          Energy & Atmosphere
+          <span class="ml-2 px-2 py-1 text-xs bg-orange-100 text-orange-700 rounded-full">33 pts</span>
+        </button>
+        
+        <button 
+          class="category-tab whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200"
+          data-name="materials-resources-tab"
+          data-description="Switch to Materials & Resources category"
+          data-category="materials-resources"
+        >
+          Materials & Resources
+          <span class="ml-2 px-2 py-1 text-xs bg-purple-100 text-purple-700 rounded-full">13 pts</span>
+        </button>
+        
+        <button 
+          class="category-tab whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200"
+          data-name="indoor-quality-tab"
+          data-description="Switch to Indoor Environmental Quality category"
+          data-category="indoor-quality"
+        >
+          Indoor Quality
+          <span class="ml-2 px-2 py-1 text-xs bg-teal-100 text-teal-700 rounded-full">15 pts</span>
+        </button>
+        
+        <button 
+          class="category-tab whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200"
+          data-name="innovation-tab"
+          data-description="Switch to Innovation category"
+          data-category="innovation"
+        >
+          Innovation
+          <span class="ml-2 px-2 py-1 text-xs bg-pink-100 text-pink-700 rounded-full">6 pts</span>
+        </button>
+        
+        <button 
+          class="category-tab whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200"
+          data-name="regional-priority-tab"
+          data-description="Switch to Regional Priority category"
+          data-category="regional-priority"
+        >
+          Regional Priority
+          <span class="ml-2 px-2 py-1 text-xs bg-indigo-100 text-indigo-700 rounded-full">4 pts</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+  
+  <div class="p-6" id="category-content">
+    <!-- Content will be dynamically loaded here -->
+  </div>
+</section>
+
+<style>
+  .category-tab {
+    @apply bg-gray-100 text-gray-600 hover:bg-gray-200 hover:text-gray-800;
+  }
+  
+  .category-tab.active {
+    @apply bg-emerald-500 text-white shadow-lg transform scale-105;
+  }
+  
+  .category-tab:hover {
+    @apply shadow-md transform translate-y-[-1px];
+  }
+</style>

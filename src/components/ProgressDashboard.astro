@@ -1,0 +1,113 @@
+---
+---
+
+<section class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+  <div class="bg-gradient-to-r from-blue-500 to-indigo-500 px-6 py-4">
+    <h2 class="text-xl font-bold text-white mb-1">Progress Dashboard</h2>
+    <p class="text-blue-100 text-sm">Overview of all categories</p>
+  </div>
+  
+  <div class="p-6 space-y-4">
+    <div class="category-progress" data-category="sustainable-sites">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-medium text-gray-700">Sustainable Sites</span>
+        <span class="text-sm text-gray-500"><span class="earned">0</span>/26 pts</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-emerald-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+    
+    <div class="category-progress" data-category="water-efficiency">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-medium text-gray-700">Water Efficiency</span>
+        <span class="text-sm text-gray-500"><span class="earned">0</span>/10 pts</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-blue-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+    
+    <div class="category-progress" data-category="energy-atmosphere">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-medium text-gray-700">Energy & Atmosphere</span>
+        <span class="text-sm text-gray-500"><span class="earned">0</span>/33 pts</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-orange-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+    
+    <div class="category-progress" data-category="materials-resources">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-medium text-gray-700">Materials & Resources</span>
+        <span class="text-sm text-gray-500"><span class="earned">0</span>/13 pts</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-purple-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+    
+    <div class="category-progress" data-category="indoor-quality">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-medium text-gray-700">Indoor Quality</span>
+        <span class="text-sm text-gray-500"><span class="earned">0</span>/15 pts</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-teal-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+    
+    <div class="category-progress" data-category="innovation">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-medium text-gray-700">Innovation</span>
+        <span class="text-sm text-gray-500"><span class="earned">0</span>/6 pts</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-pink-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+    
+    <div class="category-progress" data-category="regional-priority">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-sm font-medium text-gray-700">Regional Priority</span>
+        <span class="text-sm text-gray-500"><span class="earned">0</span>/4 pts</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2">
+        <div class="bg-indigo-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="border-t border-gray-200 p-6">
+    <div class="flex justify-between items-center mb-4">
+      <h3 class="font-semibold text-gray-900">Quick Actions</h3>
+    </div>
+    
+    <div class="grid grid-cols-1 gap-3">
+      <button 
+        class="flex items-center justify-center px-4 py-3 bg-emerald-500 text-white rounded-lg hover:bg-emerald-600 transition-colors duration-200"
+        data-name="export-report-button"
+        data-description="Export current progress as a PDF report"
+        id="export-report"
+      >
+        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/>
+        </svg>
+        Export Report
+      </button>
+      
+      <button 
+        class="flex items-center justify-center px-4 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors duration-200"
+        data-name="reset-calculator-button"
+        data-description="Reset all progress and start over"
+        id="reset-calculator"
+      >
+        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd"/>
+        </svg>
+        Reset All
+      </button>
+    </div>
+  </div>
+</section>
